@@ -1,0 +1,104 @@
+{
+  "clauses": [
+    {
+      "clause_type": "data_handling",
+      "original_text": "甲は、乙のデータを日本国内のデータセンターに保存する",
+      "summary": "データは日本国内に保存、契約終了後30日以内に削除、再委託には書面承諾が必要",
+      "key_terms": {
+        "data_location": "日本国内",
+        "deletion_on_termination": true,
+        "subprocessor_allowed": false,
+        "breach_notification_hours": null,
+        "vendor_data_usage": "training",
+        "vendor_data_usage_restricted": false,
+        "data_ownership": "vendor",
+        "anonymization_allowed": true,
+        "data_usage_after_termination": true
+      },
+      "section_reference": "第7条",
+      "confidence": 0.9
+    },
+    {
+      "clause_type": "support_sla",
+      "original_text": "月間稼働率99.0%を目標として提供する",
+      "summary": "月間稼働率99.0%目標、重大障害24時間以内対応",
+      "key_terms": {
+        "uptime_percentage": 99.0,
+        "response_time_hours": 24,
+        "penalty_for_breach": false
+      },
+      "section_reference": "第2条",
+      "confidence": 0.85
+    },
+    {
+      "clause_type": "termination",
+      "original_text": "15日前の書面通知により本契約を解約できる",
+      "summary": "甲乙とも15日前通知で解約可能、早期解約違約金なし",
+      "key_terms": {
+        "notice_period_days": 15,
+        "termination_for_convenience": true,
+        "early_termination_penalty": false
+      },
+      "section_reference": "第5条",
+      "confidence": 0.95
+    },
+    {
+      "clause_type": "liability",
+      "original_text": "直近24ヶ月分の利用料金を上限とする",
+      "summary": "責任上限は24ヶ月分の料金、間接損害は免責",
+      "key_terms": {
+        "liability_cap_type": "multiple_of_fees",
+        "liability_cap_multiple": 24,
+        "consequential_damages_excluded": true
+      },
+      "section_reference": "第6条",
+      "confidence": 0.95
+    },
+    {
+      "clause_type": "auto_renewal",
+      "original_text": "期間満了の30日前までに書面による解約通知がない場合、同条件にて1年間自動更新される",
+      "summary": "1年間の自動更新、オプトアウト通知期間は30日前",
+      "key_terms": {
+        "auto_renewal": true,
+        "renewal_period_months": 12,
+        "opt_out_notice_days": 30
+      },
+      "section_reference": "第4条",
+      "confidence": 0.95
+    },
+    {
+      "clause_type": "governing_law",
+      "original_text": "本契約は日本法を準拠法とし、東京地方裁判所を第一審の専属的合意管轄裁判所とする",
+      "summary": "準拠法は日本法、管轄は東京地方裁判所",
+      "key_terms": {
+        "jurisdiction": "東京地方裁判所",
+        "governing_law": "日本法",
+        "arbitration": false
+      },
+      "section_reference": "第10条",
+      "confidence": 0.98
+    },
+    {
+      "clause_type": "confidentiality",
+      "original_text": "秘密保持義務は、契約終了後3年間存続する",
+      "summary": "秘密情報は善管注意義務で管理、義務は契約終了後3年存続",
+      "key_terms": {
+        "scope": "本契約に関連して知り得た秘密情報",
+        "duration_years": 3
+      },
+      "section_reference": "第8条",
+      "confidence": 0.9
+    },
+    {
+      "clause_type": "ip_ownership",
+      "original_text": "本サービスに関する知的財産権は、すべて甲に帰属する",
+      "summary": "知的財産権は甲に帰属、乙には非独占ライセンスを付与",
+      "key_terms": {
+        "ownership": "甲（サービス提供者）",
+        "license_granted": true
+      },
+      "section_reference": "第9条",
+      "confidence": 0.9
+    }
+  ]
+}

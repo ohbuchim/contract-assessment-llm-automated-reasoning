@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+wheels/
+
+# Virtual environments
+.venv/
+
+# Environment / secrets
+.env
+*.key
+
+# Tools
+.mypy_cache/
+.pyright/
+.ruff_cache/
+.pytest_cache/
+
+# uv
+uv.lock
+
+# Temp / output
+tmp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

@@ -1,0 +1,49 @@
+[project]
+name = "contract-assessment"
+version = "0.1.0"
+description = "LLM + Prolog + Z3 による契約書リスクアセスメント自動化"
+requires-python = ">=3.12"
+dependencies = [
+    "pyswip>=0.3.2",
+    "z3-solver>=4.13",
+    "pydantic>=2.10",
+    "pydantic-settings>=2.7",
+    "pymupdf>=1.25",
+    "rich>=13.9",
+    "typer>=0.15",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+    "pytest-cov>=6.0",
+    "ruff>=0.9",
+    "pyright",
+]
+
+[project.scripts]
+contract-assess = "contract_assessment.main:app"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/contract_assessment/reporting/html_report.py" = ["E501"]
+"src/contract_assessment/reporting/glossary.py" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "integration: requires external services (LLM, SWI-Prolog)",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/contract_assessment"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

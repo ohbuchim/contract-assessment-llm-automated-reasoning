@@ -1,0 +1,545 @@
+{
+  "obligations": [
+    {
+      "party": "vendor",
+      "trigger": "contract_active",
+      "action": "provide_ai_platform_service",
+      "deadline_days": null,
+      "section_reference": "第3条"
+    },
+    {
+      "party": "vendor",
+      "trigger": "major_feature_discontinuation",
+      "action": "notify_customer",
+      "deadline_days": 90,
+      "section_reference": "第3条第2項"
+    },
+    {
+      "party": "vendor",
+      "trigger": "third_party_service_change",
+      "action": "notify_customer_best_effort",
+      "deadline_days": null,
+      "section_reference": "第3条第3項"
+    },
+    {
+      "party": "vendor",
+      "trigger": "critical_outage",
+      "action": "start_response",
+      "deadline_days": null,
+      "section_reference": "第4条第2項(a)"
+    },
+    {
+      "party": "vendor",
+      "trigger": "critical_outage",
+      "action": "provide_status_report",
+      "deadline_days": null,
+      "section_reference": "第4条第2項(a)"
+    },
+    {
+      "party": "vendor",
+      "trigger": "major_outage",
+      "action": "start_response",
+      "deadline_days": null,
+      "section_reference": "第4条第2項(b)"
+    },
+    {
+      "party": "vendor",
+      "trigger": "major_outage",
+      "action": "provide_status_report",
+      "deadline_days": null,
+      "section_reference": "第4条第2項(b)"
+    },
+    {
+      "party": "vendor",
+      "trigger": "minor_outage",
+      "action": "start_response",
+      "deadline_days": 1,
+      "section_reference": "第4条第2項(c)"
+    },
+    {
+      "party": "vendor",
+      "trigger": "minor_outage",
+      "action": "provide_status_report",
+      "deadline_days": 3,
+      "section_reference": "第4条第2項(c)"
+    },
+    {
+      "party": "vendor",
+      "trigger": "monthly_uptime_below_sla",
+      "action": "issue_service_credit",
+      "deadline_days": null,
+      "section_reference": "第4条第3項"
+    },
+    {
+      "party": "customer",
+      "trigger": "monthly_uptime_below_sla",
+      "action": "request_service_credit",
+      "deadline_days": null,
+      "section_reference": "第4条第5項"
+    },
+    {
+      "party": "customer",
+      "trigger": "use_ai_output_for_decision",
+      "action": "perform_human_review",
+      "deadline_days": null,
+      "section_reference": "第5条第1項"
+    },
+    {
+      "party": "customer",
+      "trigger": "invoice_received",
+      "action": "pay_fees",
+      "deadline_days": null,
+      "section_reference": "第6条第2項"
+    },
+    {
+      "party": "customer",
+      "trigger": "early_termination_during_initial_term",
+      "action": "pay_early_termination_fee",
+      "deadline_days": null,
+      "section_reference": "第8条第1項"
+    },
+    {
+      "party": "vendor",
+      "trigger": "service_discontinuation",
+      "action": "refund_prepaid_fees_prorated",
+      "deadline_days": null,
+      "section_reference": "第8条第3項"
+    },
+    {
+      "party": "vendor",
+      "trigger": "contract_active",
+      "action": "store_data_primarily_in_japan",
+      "deadline_days": null,
+      "section_reference": "第10条第1項"
+    },
+    {
+      "party": "vendor",
+      "trigger": "data_breach",
+      "action": "notify_customer",
+      "deadline_days": 3,
+      "section_reference": "第11条第1項"
+    },
+    {
+      "party": "vendor",
+      "trigger": "data_breach",
+      "action": "investigate_and_report",
+      "deadline_days": null,
+      "section_reference": "第11条第2項"
+    },
+    {
+      "party": "vendor",
+      "trigger": "data_breach_resolved",
+      "action": "submit_final_report",
+      "deadline_days": 90,
+      "section_reference": "第11条第3項"
+    },
+    {
+      "party": "customer",
+      "trigger": "data_breach",
+      "action": "no_disclosure_without_vendor_consent",
+      "deadline_days": null,
+      "section_reference": "第11条第5項"
+    },
+    {
+      "party": "customer",
+      "trigger": "input_personal_data",
+      "action": "obtain_consent_from_data_subjects",
+      "deadline_days": null,
+      "section_reference": "第12条第1項"
+    },
+    {
+      "party": "customer",
+      "trigger": "data_subject_request",
+      "action": "handle_data_subject_request",
+      "deadline_days": null,
+      "section_reference": "第12条第4項"
+    },
+    {
+      "party": "customer",
+      "trigger": "contract_active",
+      "action": "comply_with_prohibited_use_policy",
+      "deadline_days": null,
+      "section_reference": "第13条第1項"
+    },
+    {
+      "party": "customer",
+      "trigger": "publish_ai_output",
+      "action": "disclose_ai_generated_content",
+      "deadline_days": null,
+      "section_reference": "第13条第2項"
+    },
+    {
+      "party": "customer",
+      "trigger": "ai_output_infringes_third_party_rights",
+      "action": "bear_full_liability",
+      "deadline_days": null,
+      "section_reference": "第13条第4項"
+    },
+    {
+      "party": "vendor",
+      "trigger": "contract_active",
+      "action": "maintain_confidentiality",
+      "deadline_days": null,
+      "section_reference": "第14条第1項"
+    },
+    {
+      "party": "customer",
+      "trigger": "contract_active",
+      "action": "maintain_confidentiality",
+      "deadline_days": null,
+      "section_reference": "第14条第1項"
+    },
+    {
+      "party": "vendor",
+      "trigger": "contract_termination",
+      "action": "maintain_confidentiality_post_termination",
+      "deadline_days": 730,
+      "section_reference": "第14条第2項"
+    },
+    {
+      "party": "customer",
+      "trigger": "contract_termination",
+      "action": "maintain_confidentiality_post_termination",
+      "deadline_days": 730,
+      "section_reference": "第14条第2項"
+    },
+    {
+      "party": "customer",
+      "trigger": "vendor_contract_breach_or_third_party_claim",
+      "action": "indemnify_vendor",
+      "deadline_days": null,
+      "section_reference": "第16条第1項"
+    },
+    {
+      "party": "customer",
+      "trigger": "audit_reveals_excess_usage",
+      "action": "pay_excess_fees_and_audit_costs",
+      "deadline_days": null,
+      "section_reference": "第17条第2項"
+    },
+    {
+      "party": "customer",
+      "trigger": "contract_active",
+      "action": "comply_with_export_control_laws",
+      "deadline_days": null,
+      "section_reference": "第18条第1項"
+    },
+    {
+      "party": "vendor",
+      "trigger": "contract_termination_with_export_request",
+      "action": "provide_data_export",
+      "deadline_days": 30,
+      "section_reference": "第21条第1項(a)"
+    },
+    {
+      "party": "vendor",
+      "trigger": "contract_termination_no_export_request",
+      "action": "delete_input_data",
+      "deadline_days": null,
+      "section_reference": "第21条第1項(b)"
+    },
+    {
+      "party": "customer",
+      "trigger": "contract_termination",
+      "action": "pay_data_export_costs",
+      "deadline_days": null,
+      "section_reference": "第21条第1項(a)"
+    },
+    {
+      "party": "customer",
+      "trigger": "contract_termination_approaching",
+      "action": "download_output_data_before_termination",
+      "deadline_days": null,
+      "section_reference": "第21条第1項(d)"
+    },
+    {
+      "party": "vendor",
+      "trigger": "contract_assignment",
+      "action": "notify_customer_after_assignment",
+      "deadline_days": null,
+      "section_reference": "第22条第2項"
+    }
+  ],
+  "exclusions": [
+    {
+      "party": "vendor",
+      "scope": "indirect_damages",
+      "section_reference": "第15条第2項(a)"
+    },
+    {
+      "party": "vendor",
+      "scope": "consequential_damages",
+      "section_reference": "第15条第2項(a)"
+    },
+    {
+      "party": "vendor",
+      "scope": "lost_profits",
+      "section_reference": "第15条第2項(b)"
+    },
+    {
+      "party": "vendor",
+      "scope": "data_loss",
+      "section_reference": "第15条第2項(c)"
+    },
+    {
+      "party": "vendor",
+      "scope": "substitute_service_procurement_costs",
+      "section_reference": "第15条第2項(d)"
+    },
+    {
+      "party": "vendor",
+      "scope": "third_party_claims",
+      "section_reference": "第15条第2項(e)"
+    },
+    {
+      "party": "vendor",
+      "scope": "ai_output_decision_damages",
+      "section_reference": "第15条第2項(f)"
+    },
+    {
+      "party": "vendor",
+      "scope": "ai_output_inaccuracy_damages",
+      "section_reference": "第15条第2項(g)"
+    },
+    {
+      "party": "vendor",
+      "scope": "ai_model_accuracy",
+      "section_reference": "第5条第1項"
+    },
+    {
+      "party": "vendor",
+      "scope": "ai_model_performance_guarantee",
+      "section_reference": "第5条第2項"
+    },
+    {
+      "party": "vendor",
+      "scope": "ai_output_damages",
+      "section_reference": "第5条第5項"
+    },
+    {
+      "party": "vendor",
+      "scope": "ai_bias",
+      "section_reference": "第13条第3項"
+    },
+    {
+      "party": "vendor",
+      "scope": "ai_third_party_ip_infringement",
+      "section_reference": "第13条第4項"
+    },
+    {
+      "party": "vendor",
+      "scope": "force_majeure",
+      "section_reference": "第19条第1項"
+    },
+    {
+      "party": "customer",
+      "scope": "force_majeure",
+      "section_reference": "第19条第1項"
+    },
+    {
+      "party": "vendor",
+      "scope": "service_interruption",
+      "section_reference": "第4条第1項"
+    }
+  ],
+  "rights": [
+    {
+      "party": "vendor",
+      "action": "modify_terms_unilaterally",
+      "condition": "at_vendor_discretion",
+      "section_reference": "第24条第1項"
+    },
+    {
+      "party": "vendor",
+      "action": "modify_pricing",
+      "condition": "with_60_days_notice",
+      "section_reference": "第6条第4項"
+    },
+    {
+      "party": "vendor",
+      "action": "modify_service_features",
+      "condition": "at_vendor_discretion",
+      "section_reference": "第3条第2項"
+    },
+    {
+      "party": "vendor",
+      "action": "suspend_service",
+      "condition": "payment_overdue_60_days",
+      "section_reference": "第6条第3項"
+    },
+    {
+      "party": "vendor",
+      "action": "suspend_service_without_notice",
+      "condition": "export_control_violation",
+      "section_reference": "第18条第3項"
+    },
+    {
+      "party": "vendor",
+      "action": "terminate",
+      "condition": "upon_breach_by_customer",
+      "section_reference": "第8条第2項"
+    },
+    {
+      "party": "vendor",
+      "action": "terminate",
+      "condition": "payment_overdue_60_days",
+      "section_reference": "第8条第2項(b)"
+    },
+    {
+      "party": "vendor",
+      "action": "terminate",
+      "condition": "customer_is_antisocial_force",
+      "section_reference": "第20条第2項"
+    },
+    {
+      "party": "vendor",
+      "action": "discontinue_service",
+      "condition": "with_180_days_notice",
+      "section_reference": "第8条第3項"
+    },
+    {
+      "party": "vendor",
+      "action": "terminate",
+      "condition": "force_majeure_over_90_days",
+      "section_reference": "第19条第2項"
+    },
+    {
+      "party": "customer",
+      "action": "terminate",
+      "condition": "with_90_days_notice",
+      "section_reference": "第8条第1項"
+    },
+    {
+      "party": "customer",
+      "action": "terminate",
+      "condition": "vendor_is_antisocial_force",
+      "section_reference": "第20条第2項"
+    },
+    {
+      "party": "vendor",
+      "action": "use_data",
+      "condition": "for_service_operation",
+      "section_reference": "第9条第2項(a)"
+    },
+    {
+      "party": "vendor",
+      "action": "use_data_for_training",
+      "condition": null,
+      "section_reference": "第9条第2項(c)"
+    },
+    {
+      "party": "vendor",
+      "action": "use_data_for_benchmarks_and_reports",
+      "condition": "after_anonymization",
+      "section_reference": "第9条第2項(d)"
+    },
+    {
+      "party": "vendor",
+      "action": "use_data_for_marketing",
+      "condition": "after_anonymization",
+      "section_reference": "第9条第2項(e)"
+    },
+    {
+      "party": "vendor",
+      "action": "use_trained_models_post_termination",
+      "condition": null,
+      "section_reference": "第9条第6項"
+    },
+    {
+      "party": "vendor",
+      "action": "share_data_with_third_parties",
+      "condition": "at_vendor_discretion",
+      "section_reference": "第10条第4項"
+    },
+    {
+      "party": "vendor",
+      "action": "transfer_data_overseas",
+      "condition": "for_processing_or_dr",
+      "section_reference": "第10条第1項"
+    },
+    {
+      "party": "vendor",
+      "action": "assign_to_third_party",
+      "condition": "upon_corporate_reorganization",
+      "section_reference": "第22条第2項"
+    },
+    {
+      "party": "vendor",
+      "action": "audit",
+      "condition": "once_per_year",
+      "section_reference": "第17条第1項"
+    },
+    {
+      "party": "vendor",
+      "action": "control_incident_public_disclosure",
+      "condition": "at_vendor_sole_discretion",
+      "section_reference": "第11条第5項"
+    },
+    {
+      "party": "vendor",
+      "action": "add_subprocessors",
+      "condition": "with_website_notice",
+      "section_reference": "第10条第5項"
+    },
+    {
+      "party": "vendor",
+      "action": "retain_custom_model_ip",
+      "condition": null,
+      "section_reference": "第9条第4項"
+    },
+    {
+      "party": "vendor",
+      "action": "retain_output_data_ip",
+      "condition": null,
+      "section_reference": "第9条第3項"
+    },
+    {
+      "party": "vendor",
+      "action": "update_model_without_notice",
+      "condition": null,
+      "section_reference": "第5条第4項"
+    },
+    {
+      "party": "customer",
+      "action": "use_output_data",
+      "condition": "during_contract_period_only",
+      "section_reference": "第9条第3項"
+    },
+    {
+      "party": "customer",
+      "action": "request_data_export",
+      "condition": "within_30_days_of_termination",
+      "section_reference": "第21条第1項(a)"
+    },
+    {
+      "party": "customer",
+      "action": "request_security_audit",
+      "condition": "vendor_may_substitute_with_report",
+      "section_reference": "第17条第3項"
+    },
+    {
+      "party": "customer",
+      "action": "object_to_new_subprocessor",
+      "condition": "within_30_days_of_notice",
+      "section_reference": "第10条第5項"
+    },
+    {
+      "party": "customer",
+      "action": "object_to_term_changes",
+      "condition": "within_30_days_of_notice",
+      "section_reference": "第24条第3項"
+    },
+    {
+      "party": "vendor",
+      "action": "charge_late_fee",
+      "condition": "payment_overdue_30_days",
+      "section_reference": "第6条第3項"
+    },
+    {
+      "party": "vendor",
+      "action": "add_new_feature_charges",
+      "condition": null,
+      "section_reference": "第6条第5項"
+    }
+  ]
+}

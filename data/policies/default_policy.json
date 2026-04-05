@@ -1,0 +1,105 @@
+{
+  "name": "デフォルトポリシー",
+  "version": "1.1",
+  "clause_policies": {
+    "data_handling": {
+      "weight": 1.0,
+      "required": true,
+      "thresholds": {
+        "breach_notification_hours": 72
+      },
+      "acceptable_values": {
+        "vendor_data_usage": ["service_only"],
+        "data_ownership": ["customer"]
+      },
+      "expected_booleans": {
+        "vendor_data_usage_restricted": true,
+        "deletion_on_termination": true,
+        "anonymization_allowed": false,
+        "data_usage_after_termination": false
+      }
+    },
+    "liability": {
+      "weight": 1.0,
+      "required": true,
+      "thresholds": {
+        "liability_cap_multiple": 12
+      },
+      "acceptable_values": {}
+    },
+    "governing_law": {
+      "weight": 0.9,
+      "required": true,
+      "thresholds": {},
+      "acceptable_values": {
+        "jurisdiction": ["東京地方裁判所", "大阪地方裁判所"],
+        "governing_law": ["日本法"]
+      }
+    },
+    "termination": {
+      "weight": 0.8,
+      "required": true,
+      "thresholds": {
+        "notice_period_days": 30
+      },
+      "acceptable_values": {}
+    },
+    "confidentiality": {
+      "weight": 0.8,
+      "required": true,
+      "thresholds": {},
+      "acceptable_values": {}
+    },
+    "support_sla": {
+      "weight": 0.7,
+      "required": false,
+      "thresholds": {
+        "uptime_percentage": 99.5,
+        "response_time_hours": 4
+      },
+      "acceptable_values": {}
+    },
+    "indemnification": {
+      "weight": 0.7,
+      "required": false,
+      "thresholds": {},
+      "acceptable_values": {}
+    },
+    "ip_ownership": {
+      "weight": 0.6,
+      "required": false,
+      "thresholds": {},
+      "acceptable_values": {}
+    },
+    "auto_renewal": {
+      "weight": 0.5,
+      "required": false,
+      "thresholds": {
+        "opt_out_notice_days": 60
+      },
+      "acceptable_values": {}
+    },
+    "service_conditions": {
+      "weight": 0.5,
+      "required": false,
+      "thresholds": {},
+      "acceptable_values": {}
+    },
+    "ai_governance": {
+      "weight": 0.9,
+      "required": true,
+      "thresholds": {},
+      "acceptable_values": {
+        "output_data_ownership": ["customer", "shared"],
+        "custom_model_ownership": ["customer", "shared"],
+        "ai_output_liability": ["vendor", "shared"]
+      },
+      "expected_booleans": {
+        "training_data_usage": false,
+        "model_update_notification": true,
+        "bias_mitigation": true,
+        "human_oversight_required": true
+      }
+    }
+  }
+}
